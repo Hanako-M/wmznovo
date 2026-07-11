@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - NOVO Medical</title>
+  <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+  
+  <!-- Header/Navbar -->
+  <header id="navbar" class="bg-teal-500 text-white fixed w-full top-0 left-0 z-50">
+    <nav class="container mx-auto flex items-center justify-between h-16 sm:h-20 px-4 sm:px-6 lg:px-8">
+      <div class="flex-shrink-0">
+        <img src="assets/img/imagelogo.png" alt="NOVO Medical Logo" class="h-12 sm:h-16 w-auto">
+      </div>
+      <div id="nav-menu" class="absolute top-0 left-[-100%] min-h-[80vh] bg-green-950/80 w-full backdrop-blur-sm flex items-center justify-center duration-300 overflow-hidden lg:static lg:flex lg:items-center lg:justify-center lg:min-h-fit lg:bg-transparent lg:w-auto">
+        <ul class="flex flex-col items-center gap-16 lg:flex-row">
+          <li><a href="#" class="nav-link">Home</a></li>
+          <li><a href="#" class="nav-link">Products</a></li>
+          <li><a href="#" class="nav-link">About us</a></li>
+          <li><a href="#" class="nav-link">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="langBtn" class="border px-3 py-1 rounded">عربي</button>
+        <div class="lg:hidden text-xl sm:text-3xl cursor-pointer">
+          <i class="ri-menu-line" id="mainmenu"></i>
+        </div>
+      </div>
+    </nav>
+  </header>
+<!-- Contact Section -->
+  <main class="pt-24 sm:pt-28 pb-16">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Page Title -->
+      <div class="text-center mb-12">
+        <h1 class="text-4xl sm:text-5xl font-bold text-teal-600 mb-4">Contact Us</h1>
+        <p class="text-gray-600 text-lg">Send us a message and we'll respond as soon as possible.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        
+        <!-- Contact Information Sidebar -->
+        <div class="lg:col-span-1 space-y-6">
+          
+          <!-- Phone Card -->
+          <div class="bg-white rounded-lg shadow-lg p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-teal-100 rounded-full">
+                <i class="ri-phone-line text-2xl text-teal-600"></i>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800">Phone</h3>
+            </div>
+            <div class="space-y-2 pl-16">
+              <a href="tel:+201234567890" class="block text-teal-600 hover:text-teal-700">+20 123 456 7890</a>
+              <a href="tel:+201098765432" class="block text-teal-600 hover:text-teal-700">+20 109 876 5432</a>
+              <a href="tel:+201555555555" class="block text-teal-600 hover:text-teal-700">+20 155 555 5555</a>
+            </div>
+          </div>
+
+          <!-- Email Card -->
+          <div class="bg-white rounded-lg shadow-lg p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-teal-100 rounded-full">
+                <i class="ri-mail-line text-2xl text-teal-600"></i>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800">Email</h3>
+            </div>
+            <div class="space-y-2 pl-16">
+              <a href="mailto:info@novomedical.com" class="block text-teal-600 hover:text-teal-700 break-all">info@novomedical.com</a>
+              <a href="mailto:support@novomedical.com" class="block text-teal-600 hover:text-teal-700 break-all">support@novomedical.com</a>
+            </div>
+          </div>
+
+          <!-- Location Card -->
+          <div class="bg-white rounded-lg shadow-lg p-6">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-teal-100 rounded-full">
+                <i class="ri-map-pin-line text-2xl text-teal-600"></i>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800">Location</h3>
+            </div>
+            <p class="text-gray-600 pl-16">
+              123 Medical Street<br>
+              Cairo, Egypt
+            </p>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="bg-teal-50 rounded-lg p-6">
+            <h3 class="text-lg font-semibold text-teal-700 mb-3">Business Hours</h3>
+            <div class="space-y-2 text-sm">
+              <div class="flex justify-between">
+                <span class="text-gray-700">Mon - Fri:</span>
+                <span class="text-gray-600">9:00 AM - 5:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-700">Saturday:</span>
+                <span class="text-gray-600">10:00 AM - 2:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-700">Sunday:</span>
+                <span class="text-gray-600">Closed</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-2">
+          <div class="bg-white rounded-lg shadow-lg p-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6">Send us a Message</h2>
+            
+            <div id="contactForm">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <!-- Name -->
+                <div>
+                  <label for="name" class="block text-gray-700 font-medium mb-2">Full Name *</label>
+                  <input type="text" id="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                </div>
+
+                <!-- Phone -->
+                <div>
+                  <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number *</label>
+                  <input type="tel" id="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <!-- Email -->
+                <div>
+                  <label for="email" class="block text-gray-700 font-medium mb-2">Email Address *</label>
+                  <input type="email" id="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                </div>
+
+                <!-- Company -->
+                <div>
+                  <label for="company" class="block text-gray-700 font-medium mb-2">Company</label>
+                  <input type="text" id="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="mb-6">
+                <label for="subject" class="block text-gray-700 font-medium mb-2">Subject *</label>
+                <input type="text" id="subject" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+              </div>
+
+              <!-- Message -->
+              <div class="mb-6">
+                <label for="message" class="block text-gray-700 font-medium mb-2">Your Message *</label>
+                <textarea id="message" rows="6" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent resize-none"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button onclick="handleSubmit()" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300 flex items-center justify-center gap-2">
+                <i class="ri-send-plane-fill"></i>
+                <span>Send Message</span>
+              </button>
+
+              <!-- Success Message -->
+              <div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
+                <i class="ri-checkbox-circle-fill"></i> Thank you! Your message has been sent successfully.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <script src="contact.js"></script>
+
+</body>
+</html>
